@@ -1,0 +1,17 @@
+[gd_resource type="Resource" load_steps=4 format=2]
+
+[ext_resource path="res://src/Guns/GunResource.gd" type="Script" id=1]
+[ext_resource path="res://Assets/Shotgun.png" type="Texture" id=2]
+[ext_resource path="res://src/Bullet.tscn" type="PackedScene" id=3]
+
+[resource]
+script = ExtResource( 1 )
+gun_name = "Shotgun"
+gun_sprite = ExtResource( 2 )
+Bullet = ExtResource( 3 )
+shot_type = 0
+magazine_size = 8
+default_ammo_amount = 24
+reload_time = 1.0
+shots_per_second = 3.0
+sprite_x_offset = 1.0

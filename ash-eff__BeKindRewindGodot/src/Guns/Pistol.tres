@@ -1,0 +1,17 @@
+[gd_resource type="Resource" load_steps=4 format=2]
+
+[ext_resource path="res://src/Guns/GunResource.gd" type="Script" id=1]
+[ext_resource path="res://Assets/Pistol.png" type="Texture" id=2]
+[ext_resource path="res://src/Bullet.tscn" type="PackedScene" id=3]
+
+[resource]
+script = ExtResource( 1 )
+gun_name = "Pistol"
+gun_sprite = ExtResource( 2 )
+Bullet = ExtResource( 3 )
+shot_type = 1
+magazine_size = 16
+default_ammo_amount = 48
+reload_time = 0.5
+shots_per_second = 5.0
+sprite_x_offset = 4.0
